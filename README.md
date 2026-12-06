@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Chen 👋
 
-<!--
-**i2000/i2000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Java engineer** focused on backend systems with **Spring / Spring Boot**, and an
+active explorer of **AI agents and LLM-powered applications**.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🏗️ Design and build backend services in Java — APIs, data pipelines, and the glue between systems
+- 🤖 Build with LLMs: currently exploring the **Grok (xAI) API** and agent workflows
+- 📚 Learn in public: I read framework source (Spring internals are a favorite) and turn notes into small projects
+
+## Featured projects
+
+- **[grok-java-starter](https://github.com/i2000/grok-java-starter)** — a minimal Spring Boot starter for the Grok (xAI) API: a zero-SDK Java client with a clean REST wrapper
+- **[mini-spring](https://github.com/i2000/mini-spring)** — a stripped-down Spring framework (IoC, AOP, lifecycle) for understanding how Spring works under the hood
+
+## Tech I work with
+
+`Java` · `Spring Boot` · `Spring MVC` · `MyBatis` · `MySQL` · `Redis` · `Maven` · `Git` · `LLM APIs`
+
+## Find me
+
+- X: [@pixmithforge](https://x.com/pixmithforge)
+- GitHub: you're already here 🙂
+
+---
+
+*Always happy to talk about Java, Spring internals, or building with AI.*
